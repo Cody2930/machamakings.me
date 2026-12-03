@@ -59,7 +59,7 @@
   width: auto;
   height: auto;
   min-height: 360px;
-  max-height: 760px;
+  max-height: auto;
   overflow: hidden;
   display: grid;
   place-items: center;
