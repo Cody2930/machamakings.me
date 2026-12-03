@@ -57,7 +57,7 @@
   justify-self: stretch;
   min-width: 0;
   width: auto;
-  height: 70vh;
+  height: auto;
   min-height: 360px;
   max-height: 760px;
   overflow: hidden;
